@@ -6,7 +6,7 @@
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Repositories-17-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Repositories-20-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-6366F1?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Interest-Artificial%20Intelligence-8B5CF6?style=for-the-badge" />
 </p>
